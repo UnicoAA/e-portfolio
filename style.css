@@ -1,5 +1,5 @@
 /* =========================================
-   THEME VARIABLES (Edit colors easily here)
+   THEME VARIABLES 
    ========================================= */
 :root {
   --bg-black: #0a0a0f;
@@ -176,7 +176,7 @@ p.lead {
 }
 
 /* =========================================
-   CARDS & GRIDS (Home Highlights & About)
+   CARDS & GRIDS 
    ========================================= */
 .grid-3 {
   display: grid;
@@ -309,15 +309,13 @@ p.lead {
   padding-top: 1rem;
   border-top: 1px solid var(--border-subtle);
   font-size: 0.88rem;
-}
-.project-meta {
-  margin-top: auto;
-  padding-top: 1rem;
-  border-top: 1px solid var(--border-subtle);
-  font-size: 0.88rem;
   display: flex;
   flex-direction: column;
   gap: 0.45rem;
+}
+
+.project-meta a {
+  display: block;
 }
 
 .project-meta a.live-link {
@@ -328,6 +326,7 @@ p.lead {
 .project-meta a.live-link:hover {
   color: var(--purple-glow);
 }
+
 /* =========================================
    FOOTER
    ========================================= */
