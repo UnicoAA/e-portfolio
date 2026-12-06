@@ -310,7 +310,24 @@ p.lead {
   border-top: 1px solid var(--border-subtle);
   font-size: 0.88rem;
 }
+.project-meta {
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.88rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
 
+.project-meta a.live-link {
+  color: var(--text-muted);
+  font-size: 0.84rem;
+}
+
+.project-meta a.live-link:hover {
+  color: var(--purple-glow);
+}
 /* =========================================
    FOOTER
    ========================================= */
